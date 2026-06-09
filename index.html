@@ -44,21 +44,23 @@
         <div class="progress-fill" id="progress-fill"></div>
     </div>
 
+    <!-- 上：文章顯示區（只顯示文章與進度） -->
     <div class="typing-zone" id="typing-zone">
         <div class="text-display" id="text-display"></div>
+    </div>
+
+    <!-- 下：可見的輸入框 -->
+    <div class="input-section">
         <textarea
             id="input"
-            class="input-capture"
+            class="visible-input"
             autocomplete="off"
             autocorrect="off"
             autocapitalize="off"
             spellcheck="false"
-            tabindex="0"
+            placeholder="點擊此處開始打字 · Tab 重新開始 · Enter 清空重打"
+            rows="2"
         ></textarea>
-        <div class="start-hint" id="start-hint">
-            <div class="hint-text">點擊此處開始打字</div>
-            <div class="hint-sub">Tab 鍵可重新開始</div>
-        </div>
     </div>
 
     <div class="actions">
@@ -77,11 +79,6 @@
         </button>
     </div>
 
-    <div class="keyboard-hint">
-        <span class="key-badge">Tab</span> 重新開始 &nbsp;&nbsp;
-        <span class="key-badge">←</span> 刪除上一字
-    </div>
-
     <!-- Keyboard / hand diagram -->
     <div class="kb-toggle-bar">
         <button class="kb-toggle-btn" id="kb-toggle">
@@ -97,6 +94,7 @@
         <div class="kb-mode-bar">
             <button class="kb-mode-btn active" data-mode="pc">⊞ Windows / PC</button>
             <button class="kb-mode-btn" data-mode="mac">⌘ Mac</button>
+            <button class="kb-mode-btn" data-mode="zhuyin">注音 BoPoMoFo</button>
         </div>
         <div class="kb-layout">
 
